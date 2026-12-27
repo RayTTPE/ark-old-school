@@ -6,6 +6,22 @@
 <title>Thailand RPG OLD SCHOOL X100 | คู่มือผู้เล่น ARK</title>
 <link rel="icon" href="crest.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css?v=primal-chroma-1"><link rel="stylesheet" href="market.css?v=1">
+<style>
+/* Capital market: the town scene is decorative, not a caption. */
+#market.capital-market{position:relative;isolation:isolate;overflow:hidden;background:#14201f;border-block:1px solid #8ba19a45}
+#market.capital-market::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(9,15,19,.9) 0%,rgba(9,15,19,.57) 48%,rgba(9,15,19,.22) 100%),linear-gradient(0deg,#10191ef0 0%,transparent 39%,transparent 68%,#10191e55 100%),url("ark-market-town.webp") center 45%/cover no-repeat}
+#market .section-heading{max-width:720px;text-shadow:0 2px 12px #000}
+#market .section-heading h2{color:#fff9ef}
+#market .section-heading p{color:#e4ece9}
+#market .market-home-card{background:linear-gradient(130deg,#102f31d9,#172a33d9);backdrop-filter:blur(7px);box-shadow:0 12px 32px #080d1266}
+#market .market-home-card:nth-child(2){background:linear-gradient(130deg,#372823db,#1e2b32db)}
+#market .market-home-card p{color:#e2e8e7}
+@media(max-width:560px){
+#market.capital-market{padding-top:160px}
+#market.capital-market::before{background:linear-gradient(180deg,#10191e12 0,#10191e20 115px,#10191ec0 215px,#10191ef7 370px,#10191e 530px),url("ark-market-town.webp") center top/auto 390px no-repeat}
+#market .market-home-card{backdrop-filter:none}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#home">ข้ามไปยังเนื้อหา</a>
@@ -34,12 +50,12 @@
   <div><span class="overline">COMMUNITY</span><strong>เล่นฟรี</strong><span>สนับสนุนได้ตามสมัครใจ</span></div>
 </div></section>
 
-<section class="section wrap" id="market">
+<section class="section capital-market" id="market"><div class="wrap">
 <div class="section-heading"><span class="eyebrow">THE CAPITAL MARKET</span><h2>ร้านค้าในเมืองหลวง</h2><p>รวบรวมแต้มจากการเล่น แล้วเดินไปเปิดหน้าต่างร้านในเกมที่จุดซื้อขายภายใน Safe Zone</p><span class="pill muted">อยู่ระหว่างพัฒนา</span></div>
 <div class="market-home-grid">
  <article class="market-home-card"><span class="market-card-label">01 / THE BEAST YARD</span><h3>คอกสัตว์</h3><p>เดินเข้าคอกสัตว์แล้วพิมพ์ /buy เพื่อเปิดหน้าต่างเลือกสัตว์และเลเวล 190 หรือ 400 ตามแผน</p><a class="button primary" href="animals.html">วิธีซื้อสัตว์ในเกม</a></article>
  <article class="market-home-card"><span class="market-card-label">02 / THE BLACKSMITH</span><h3>โรงตีเหล็ก</h3><p>เดินเข้าโรงตีเหล็กแล้วพิมพ์ /buy เพื่อเปิดหน้าต่างเลือกไอเทมและจำนวน พร้อมคำนวณแต้ม</p><a class="button primary" href="items.html">วิธีซื้อไอเทมในเกม</a></article>
-</div></section>
+</div></div></section>
 <section class="section wrap" id="story">
  <div class="section-heading"><span class="eyebrow">OUR STORY</span><h2>ทำไมต้อง Old School RPG?</h2><p>เซิร์ฟที่เริ่มต้นจากความทรงจำของผู้เล่นคนหนึ่ง</p></div>
  <div class="story-grid">
