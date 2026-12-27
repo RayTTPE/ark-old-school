@@ -35,6 +35,13 @@
 @media(prefers-reduced-motion:no-preference){.section-heading.legend-arrived h2{animation:legendChapter .58s cubic-bezier(.22,.75,.25,1) both}}
 @media(prefers-reduced-motion:reduce){.hero-typing.typing-active .type-full{opacity:1!important}.hero-typing .type-render{display:none!important}}
 </style>
+<style>
+.hero-typing.typing-loop{position:relative;padding-right:29px}
+.hero-typing .type-render[hidden]{display:none!important}
+.hero-typing .typing-toggle{position:absolute;right:0;top:1px;width:26px;height:26px;padding:0;display:grid;place-items:center;background:none;border:1px solid transparent;border-radius:6px;color:inherit;font:inherit;font-size:.85rem;opacity:.6;cursor:pointer;line-height:1}
+.hero-typing .typing-toggle:hover,.hero-typing .typing-toggle:focus-visible{opacity:1;border-color:currentColor}
+@media(prefers-reduced-motion:reduce){.hero-typing.typing-loop{padding-right:0!important}.hero-typing .typing-toggle{display:none!important}}
+</style>
 </head>
 <body>
 <a class="skip" href="#home">ข้ามไปยังเนื้อหา</a>
@@ -184,14 +191,40 @@
   if(motion.matches)return;
   const p=document.querySelector('.hero-typing'), full=p&&p.querySelector('.type-full');
   if(full&&'Segmenter' in Intl){
-    const original=full.textContent;
-    const letters=Array.from(new Intl.Segmenter('th',{granularity:'grapheme'}).segment(original),x=>x.segment);
-    const render=document.createElement('span');render.className='type-render';render.setAttribute('aria-hidden','true');p.appendChild(render);p.classList.add('typing-active');
-    let n=0, timer, done=false;
-    function finish(){if(done)return;done=true;clearTimeout(timer);p.classList.remove('typing-active');render.remove();}
-    function tick(){if(motion.matches){finish();return;}if(n>=letters.length){timer=setTimeout(finish,2580);return;}render.textContent+=letters[n++];timer=setTimeout(tick,letters[n-1]===' '?75:34);}
-    timer=setTimeout(tick,320);
-    if(motion.addEventListener)motion.addEventListener('change',()=>{if(motion.matches)finish();},{once:true});
+    const messages=[
+      'โลก PvP ที่ยังมีบ้านให้กลับมา',
+      'สู้เมื่ออยากสู้ สร้างเมื่ออยากสร้าง',
+      'แล้วมาสนุกกับคนรอบตัวไปด้วยกัน'
+    ];
+    const segmenter=new Intl.Segmenter('th',{granularity:'grapheme'});
+    const groups=messages.map(message=>Array.from(segmenter.segment(message),x=>x.segment));
+    const render=document.createElement('span');render.className='type-render';render.setAttribute('aria-hidden','true');
+    const toggle=document.createElement('button');toggle.type='button';toggle.className='typing-toggle';toggle.textContent='Ⅱ';toggle.setAttribute('aria-label','หยุดเอฟเฟกต์พิมพ์ข้อความ');toggle.title='หยุดเอฟเฟกต์พิมพ์ข้อความ';
+    p.append(render,toggle);p.classList.add('typing-active','typing-loop');
+    let i=0,n=0,phase='type',timer,paused=false;
+    function schedule(ms){clearTimeout(timer);timer=setTimeout(tick,ms);}
+    function draw(){render.textContent=groups[i].slice(0,n).join('');}
+    function tick(){
+      if(paused||motion.matches)return;
+      if(document.hidden){schedule(250);return;}
+      const letters=groups[i];
+      if(phase==='type'){
+        if(n<letters.length){n++;draw();schedule(letters[n-1]===' '?80:48);return;}
+        phase='erase';schedule(2200);return;
+      }
+      if(n>0){n--;draw();schedule(27);return;}
+      i=(i+1)%groups.length;phase='type';schedule(350);
+    }
+    function setPaused(value){
+      paused=value;clearTimeout(timer);p.classList.toggle('typing-active',!paused);
+      render.hidden=paused;toggle.textContent=paused?'▷':'Ⅱ';
+      const label=paused?'เล่นเอฟเฟกต์พิมพ์ข้อความ':'หยุดเอฟเฟกต์พิมพ์ข้อความ';
+      toggle.setAttribute('aria-label',label);toggle.title=label;
+      if(!paused){i=0;n=0;phase='type';draw();schedule(280);}
+    }
+    toggle.addEventListener('click',()=>setPaused(!paused));
+    if(motion.addEventListener)motion.addEventListener('change',()=>{if(motion.matches)setPaused(true);else setPaused(false);});
+    schedule(280);
   }
   if('IntersectionObserver' in window){
     const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('legend-arrived');observer.unobserve(entry.target);}}),{threshold:.12});
