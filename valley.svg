@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#101d24"/><stop offset=".55" stop-color="#466256"/><stop offset="1" stop-color="#ccac6b"/></linearGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#E2C581"/><stop offset="1" stop-color="#B0834B"/></linearGradient>
+<linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#789684"/><stop offset="1" stop-color="#153D36"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#e6c786" stop-opacity=".5"/><stop offset="1" stop-color="#e6c786" stop-opacity="0"/></radialGradient>
+<pattern id="grain" width="39" height="39" patternUnits="userSpaceOnUse"><path d="M3 7h1m14 12h1m8 11h1m-17 5h1" stroke="#eee6ce" opacity=".075" stroke-width="2"/></pattern>
+<g id="pine"><path d="M0 0-17 35h8L-24 61h13l-18 25H-6v18H6V86h23L11 61h13L9 35h8z"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h1400v800H0z"/>
+<circle cx="1063" cy="240" r="269" fill="url(#glow)"/><circle cx="1063" cy="240" r="86" fill="url(#sun)" opacity=".92"/>
+<g fill="none" stroke="#d6caab" stroke-width="2" opacity=".26"><path d="M800 150c80-25 158-21 224-5m37-33c97-27 199-18 309 4M646 275c74-17 159-16 221 0m222 34c101-17 207-17 311 3"/></g>
+<path d="M0 420 145 320 220 351 310 230 361 293 459 150 520 263 575 239 650 365 733 274 804 323 881 206 970 333 1046 291 1140 351 1250 255 1400 370V800H0" fill="#45665c"/>
+<path d="m458 150-42 105 37-12 14 16 15-42 38 46-24-67zM881 206l-31 73 36-17 14 13 11-28z" fill="#a8b2a0" opacity=".8"/>
+<path d="M0 459 130 387 235 468 357 371 424 479 516 376 588 424 677 514 757 441 842 487 923 382 1030 491 1127 383 1215 442 1320 351 1400 418v382H0" fill="#2c554b"/>
+<path d="M0 541 170 505 295 568 428 495 562 589 724 499 824 579 941 479 1044 540 1160 488 1242 561 1400 461v339H0" fill="#1e4139"/>
+<path d="M0 628c247-31 412-25 592-68 157-38 279-53 442-31 139 18 249 12 366-21v292H0" fill="url(#water)"/>
+<g stroke="#bed3b5" opacity=".28" stroke-width="2"><path d="M709 601h145m65 12h202m-505 30h210m-49 13h108m124-73h153m-812 89h213m318 25h195m-447 26h319m-580-86h126"/></g>
+<path d="M0 625c115-42 240-44 330-27s156 59 245 69l-98 133H0zM1400 597c-113-39-217-47-311-5-84 38-140 67-225 87l129 121h407z" fill="#13382f"/>
+<!-- original walled citadel on a plateau -->
+<path d="M907 525c79-15 188-13 267 8l-13 44-269-7-33-16z" fill="#253e31"/>
+<g fill="#9b906c" stroke="#465b49" stroke-width="2"><path d="M920 474h32v72h-32zM952 492h104v50H952zM1057 464h39v80h-39zM1096 505h58v42h-58zM1154 481h25v64h-25z"/><path d="M918 473v-13h7v8h7v-8h7v8h7v-8h8v13zM1055 464v-16h9v9h9v-9h9v9h8v-9h8v16zM1152 481v-13h6v7h7v-7h8v7h7v-7h2v13z"/></g>
+<path d="M979 542v-24a17 17 0 0 1 34 0v24" fill="#19342c"/><path d="M946 447v-34l32 7-32 9M1080 449v-36l34 8-34 9" fill="#bda259" stroke="#c7ad68" stroke-width="1"/>
+<g fill="#25463a" opacity=".9"><use href="#pine" x="887" y="450"/><use href="#pine" x="1227" y="441"/><use href="#pine" x="1263" y="410"/><use href="#pine" x="846" y="478"/></g>
+<!-- prehistoric silhouettes, original artwork -->
+<g fill="#142f2a"><path d="M720 620c-16-10-30-13-51-12l-34 2c-22 1-38-4-55-20 1 22 22 42 47 44l12 1-7 35h13l16-34 23-1 8 35h13l-2-43c15-10 28-25 33-44l15-40c5-15 13-17 35-17 6-14-5-22-19-20-18 1-32 10-42 33l-16 42c-7 16-15 23-31 20z"/><path d="M1161 219c-11-10-29-15-49-17 17 14 29 26 37 42 7-13 13-17 24-19 11-2 19 0 35 10-10-26-30-32-47-16zM993 153c-8-8-20-9-34-8 10 9 19 18 23 28 6-11 10-15 22-11l16 7c-8-16-17-20-27-16z"/></g>
+<g fill="#0d2622"><use href="#pine" x="50" y="461" transform="scale(1.9)"/><use href="#pine" x="94" y="553"/><use href="#pine" x="156" y="502"/><use href="#pine" x="311" y="564"/><use href="#pine" x="1306" y="527"/><use href="#pine" x="1350" y="484"/><use href="#pine" x="1215" y="584"/></g>
+<path d="M0 713c130-46 191-35 306-22 127 14 231 70 325 59 124-14 170-56 306-63 174-10 317 44 463 3v110H0z" fill="#0b201d"/>
+<path fill="url(#grain)" d="M0 0h1400v800H0z"/>
+</svg>
