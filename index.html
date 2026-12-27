@@ -42,6 +42,48 @@
 .hero-typing .typing-toggle:hover,.hero-typing .typing-toggle:focus-visible{opacity:1;border-color:currentColor}
 @media(prefers-reduced-motion:reduce){.hero-typing.typing-loop{padding-right:0!important}.hero-typing .typing-toggle{display:none!important}}
 </style>
+
+<style id="support-payment-style">
+.support-tier-readiness{border:1px solid #bda16d;background:linear-gradient(135deg,#3b2e20b8,#192c31);padding:17px 19px;border-radius:12px;margin:20px 0;color:#e9dfd0;line-height:1.75}
+.support-tier-readiness strong{color:#ffd493;display:block;margin-bottom:3px}
+.support-payment{scroll-margin-top:100px;position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.42fr);gap:28px;align-items:start;margin:30px 0 16px;padding:clamp(17px,3vw,30px);border:1px solid #97a07e;border-radius:14px;background:var(--grain),var(--terrain),radial-gradient(ellipse at 10% 0%,#45514a82,transparent 50%),linear-gradient(130deg,#273e39,#1d2b35)}
+.support-payment-head{grid-column:1/-1;border-bottom:1px solid #7b8d8266;padding-bottom:18px}
+.support-payment-head h3{font-size:clamp(1.5rem,3vw,2.1rem);margin:7px 0;line-height:1.3;color:#f5eee3}
+.support-payment-head p{max-width:860px}
+.support-pay-qr{margin:0;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;border:1px solid #afbfa06e;background:#1220289e;border-radius:11px;padding:16px 14px;gap:12px}
+.support-pay-qr img{display:block;width:min(100%,258px);height:auto;max-width:100%;border-radius:7px;background:white;box-shadow:0 8px 30px #080d1473}
+.support-pay-qr figcaption{font-size:.86rem;line-height:1.65;color:#e1e1cf}
+.support-payment-instructions{min-width:0}
+.support-payment-instructions h4{font-size:1.15rem;margin:0 0 10px;color:#f0ecdf}
+.support-payment-instructions ol{display:grid;gap:11px;margin:0 0 14px;padding:0;list-style:none;counter-reset:payment-step}
+.support-payment-instructions li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;align-items:start;color:#d6e2dd;line-height:1.6;margin:0;padding:0}
+.support-payment-instructions li::before{counter-increment:payment-step;content:counter(payment-step);display:grid;place-items:center;min-width:28px;height:28px;border:1px solid #829e96;color:#e5f5ec;background:#203d38;border-radius:5px;font-weight:900}
+.support-payment-instructions li strong{display:block;color:#f3eedf;font-weight:800}
+.support-pay-caution{font-size:.85rem;line-height:1.7;background:#3e302483;border:1px solid #bc975c78;border-radius:7px;padding:13px 15px;margin-top:12px;color:#ffe3b9}
+.support-pay-discord{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:15px;color:#c6e1e5;font-size:.86rem}
+.support-pay-discord a,.support-payment-textlink{color:#b5eadc;text-decoration:underline;text-underline-offset:3px}
+#discord-payment-contact{display:inline-flex;padding:6px 11px;border-radius:5px;background:#192d42;border:1px solid #8aaaba;color:#cbdefa;font-weight:700;overflow-wrap:anywhere;max-width:100%}
+.support-pay-jump{display:inline-flex;margin-top:13px}
+@media(max-width:760px){.support-payment{grid-template-columns:minmax(0,1fr);gap:18px;padding:17px;margin-top:25px}.support-payment-head{padding-bottom:15px}.support-pay-qr{padding:14px}.support-pay-qr img{width:min(100%,260px)}.support-tier-readiness{padding:14px}.support-pay-discord{align-items:flex-start}.support-payment{scroll-margin-top:85px}}
+</style>
+
+<style id="support-community-layout">
+#nav .discord-nav-link{color:#d5dcff;font-weight:800}
+#nav .discord-nav-link:hover{color:#f4edff}
+.support-community-discord{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:18px 0 20px;padding:20px;border:1px solid #8694c2;border-radius:12px;background:linear-gradient(125deg,#2b355bda,#182c37);box-shadow:0 9px 26px #0c12216b}
+.support-community-discord h3{color:#f5eefe;font-size:clamp(1.14rem,2.5vw,1.5rem);line-height:1.4;margin:0 0 5px}
+.support-community-discord p{color:#d0dbe6;margin:0;line-height:1.65;font-size:.95rem}
+.support-community-discord #discord-payment-contact{display:inline-flex;align-items:center;justify-content:center;flex:none;max-width:100%;padding:11px 15px;border-radius:7px;background:#5967a8;border:1px solid #abb5e5;color:#fff;font-weight:750;text-align:center;text-decoration:none;white-space:normal}
+.support-community-discord #discord-payment-contact:hover{background:#6876bb}
+.footer-support{border-top:1px solid #8ba19a6b;padding:24px 16px 21px;background:linear-gradient(175deg,#16242a,#11191e)}
+.footer-support-inner{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;margin:auto;max-width:780px;color:#e6e1d7}
+.footer-support-inner h2{font-size:clamp(1rem,2.5vw,1.25rem);font-weight:800;color:#f5e9d4;line-height:1.5;margin:0}
+.footer-support-inner p{margin:0;line-height:1.65;font-size:.86rem;color:#cad3d5}
+.footer-support-inner img{display:block;width:min(100%,230px);height:auto;max-width:100%;border-radius:7px;background:#fff;box-shadow:0 6px 21px #0b1118a1}
+.footer-support-inner a{color:#d4ddff;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.support-community-discord{flex-direction:column;align-items:stretch;gap:13px;padding:15px;margin:15px 0}.support-community-discord #discord-payment-contact{width:100%}.footer-support{padding:20px 16px}.footer-support-inner img{width:min(100%,230px)}}
+@media(min-width:1181px) and (max-width:1320px){.topbar:has(.discord-nav-link){gap:12px;padding-inline:16px}.topbar:has(.discord-nav-link) #nav{gap:10px}.topbar:has(.discord-nav-link) #nav a{font-size:.79rem}}
+</style>
 </head>
 <body>
 <a class="skip" href="#home">ข้ามไปยังเนื้อหา</a>
@@ -49,7 +91,7 @@
   <a href="#home" class="brand"><img src="ark-dragon-crest.png" alt="" width="50" height="50"><span><strong>OLD SCHOOL<span class="gold"> RPG</span></strong><small>THAILAND · ARK X100</small></span></a>
   <button id="menu" class="menu" aria-expanded="false" aria-controls="nav">เมนู <span aria-hidden="true">☰</span></button>
   <nav id="nav" aria-label="เมนูหลัก">
-    <a href="#home">หน้าแรก</a><a href="#rules">กฎเซิร์ฟ</a><a href="#pve">กฎ PvE</a><a href="#safe">Safe Zone</a><a href="#donate">สนับสนุน</a><a href="#vip">คำสั่ง VIP</a><a href="animals.html" class="market-nav-link">คอกสัตว์<small>(อยู่ระหว่างพัฒนา)</small></a><a href="items.html" class="market-nav-link">โรงตีเหล็ก<small>(อยู่ระหว่างพัฒนา)</small></a><a href="#start" class="nav-cta">วิธีเข้าเล่น</a>
+    <a href="#home">หน้าแรก</a><a href="#rules">กฎเซิร์ฟ</a><a href="#pve">กฎ PvE</a><a href="#safe">Safe Zone</a><a href="#donate">สนับสนุน</a><a href="#vip">คำสั่ง VIP</a><a href="https://discord.gg/ZD5kxct4T" class="discord-nav-link" target="_blank" rel="noopener noreferrer">Discord</a><a href="animals.html" class="market-nav-link">คอกสัตว์<small>(อยู่ระหว่างพัฒนา)</small></a><a href="items.html" class="market-nav-link">โรงตีเหล็ก<small>(อยู่ระหว่างพัฒนา)</small></a><a href="#start" class="nav-cta">วิธีเข้าเล่น</a>
   </nav>
 </header>
 <main>
@@ -82,7 +124,7 @@
    <article class="story-card"><span class="quote-mark" aria-hidden="true">“</span><h3>สมัยก่อนผมเล่น ARK กับเพื่อน ๆ สนุกมากครับ</h3><p>แต่ในยุคนั้น เวลาเข้ามาเล่น PvP ทุกเซิร์ฟมีคนเยอะ เจอใครก็ต้องเตรียมสู้หรือระวังถูกตามรอยไปตีบ้าน กว่าจะฟาร์ม สร้างบ้านขึ้นมาได้ บางทีเล่นไม่กี่วันก็หมดแล้ว ยิ่งเล่นคนเดียวก็ยิ่งไม่กล้าสร้างอะไรใหญ่ ๆ</p><p>ผมชอบสร้างเมืองไปเรื่อย ๆ และก็อยากเห็นคนอื่นเล่นสนุก ต่อสู้ แข่งขัน และใช้ชีวิตรอบ ๆ ตัวเรา เลยอยากมีพื้นที่กลางเมืองซึ่งทุกคนสบายใจ มีอะไรให้ดูและใช้งานจริง ขณะที่โลกภายนอกยังเป็น PvP เต็มรูปแบบ</p><p>เซิร์ฟนี้เปิดจากเครื่องของผมเอง ไม่ได้เช่าโฮสต์ไว้ จึงมีแนวทางสนับสนุนค่าใช้จ่ายสำหรับใครที่อยากช่วย โดยแลกกับความสะดวกหรือสิทธิ์ตามกติกา ไม่ได้บังคับให้ใครจ่ายเพื่อเข้ามาเล่นครับ</p><div class="signature"><img src="ark-dragon-crest.png" alt="" width="44" height="44"><div><strong>เล้ง</strong><small>ผู้ก่อตั้ง Thailand RPG OLD SCHOOL X100</small></div></div></article>
    <div class="principles"><article><span class="line-icon">⚒</span><h3>สร้างได้อย่างมีความหมาย</h3><p>เมืองกลางเป็นพื้นที่ชุมชน และผู้ที่อยากเน้นสร้างสามารถเลือกสิทธิ์ PvE เมื่อระบบผ่านการทดสอบพร้อมใช้งาน</p></article><article><span class="line-icon">⚔</span><h3>ความสนุกแบบ Old School</h3><p>ออกผจญภัย สำรวจ จับไดโน และต่อสู้กับผู้เล่นอื่นนอกเมืองได้ในกติกาที่เท่าเทียม</p></article><article><span class="line-icon">✦</span><h3>Community ของเรา</h3><p>มีทั้งคนเล่นเดี่ยว ผู้เล่นสายสร้าง และสาย PvP ให้เป็นเพื่อนร่วมโลก ไม่ใช่คู่แข่งตลอดเวลา</p></article></div>
  </div>
- <div class="notice"><span class="notice-label">สถานะระบบ</span><p>โลกหลักทั้งสองแมพเปิดแบบ PvP แล้ว มีระบบ Safe Zone และ Royal Build ส่วนระบบ VIP/แต้มและแพ็กไดโนอยู่ระหว่างเตรียมเปิดให้บริการ ยังไม่รับเงินผ่านเว็บไซต์นี้</p></div>
+ <div class="notice"><span class="notice-label">สถานะระบบ</span><p>โลกหลักทั้งสองแมพเปิดแบบ PvP แล้ว มีระบบ Safe Zone และ Royal Build ระบบแต้มและสิทธิ์ VIP เปิดใช้งานแล้ว ส่วนคำสั่งช่วยเพาะพันธุ์ ระบบรับไดโนอัตโนมัติ และร้านค้าอยู่ระหว่างพัฒนา กรุณาติดต่อแอดมินส่วนตัวก่อนสนับสนุน</p></div>
 </section>
 
 <section class="section shade" id="rules"><div class="wrap">
@@ -103,7 +145,7 @@
  <div class="section-heading"><span class="eyebrow">PERSONAL PROTECTION</span><h2>กฎผู้ถือสิทธิ์ PvE</h2><p>เลือกอยู่อย่างสงบได้ แต่ไม่ใช่เกราะสำหรับกลับไปเล่น PvP แบบได้เปรียบ</p></div>
  <div class="split"><article class="panel good"><div class="panel-head"><span class="symbol">✓</span><h3>สิ่งที่ทำได้</h3></div><ul><li>สร้างบ้านและพัฒนาฐานของตน</li><li>ฟาร์มทรัพยากร ล่า จับ และผสมพันธุ์ไดโน</li><li>สำรวจแผนที่และทำกิจกรรม PvE</li><li>ค้าขาย ช่วยเหลือ และร่วมกิจกรรมที่ไม่ใช่การโจมตีผู้เล่น</li></ul></article><article class="panel bad"><div class="panel-head"><span class="symbol">×</span><h3>สิ่งที่ห้าม</h3></div><ul><li>โจมตีผู้เล่น ฐาน หรือสัตว์ของผู้เล่นอื่น</li><li>นำสัตว์ลาก ดัน จับ ยก หรือวางกับดักใส่คนอื่น</li><li>ส่อง/ชี้เป้า/ส่งของให้ทีมเพื่อช่วย raid ขณะที่ถือสิทธิ์</li><li>ใช้สิทธิ์เพื่อซ่อนตัว เก็บ loot จากการ raid หรือหลบการต่อสู้</li><li>สร้างกำแพงปิดทางสาธารณะ หรือสลับเผ่าเพื่อหลบกฎ</li></ul></article></div>
  <div class="soft-callout"><strong>สำคัญ:</strong> สิทธิ์ PvE และ VIP เป็นคนละระบบ สิทธิ์ PvE ไม่ได้หมายถึงอมตะต่อสัตว์ป่าหรือสิ่งแวดล้อม และไม่ได้คุ้มครองสมาชิกเผ่าทั้งหมดโดยอัตโนมัติจนกว่าจะยืนยันพฤติกรรมในเกมจริง</div>
- <details class="faq"><summary>ได้รับสิทธิ์ PvE แล้วต้องทำอะไร?</summary><p>แอดมินจะมอบแพ็กให้ตามชื่อตัวละครจริงที่ออนไลน์ ผู้เล่นต้องกดรับด้วยคำสั่งของระดับนั้น และเช็กเวลาคงเหลือก่อนนำไปใช้งาน ดูวิธีรับสิทธิ์ในหมวดสนับสนุนด้านล่าง</p></details>
+ <details class="faq"><summary>ได้รับสิทธิ์ PvE แล้วต้องทำอะไร?</summary><p>แอดมินจะมอบแพ็กให้ตามชื่อตัวละครจริงที่ออนไลน์ ผู้เล่นต้องกดรับด้วยคำสั่งของระดับนั้น และเช็กเวลาคงเหลือก่อนนำไปใช้งาน ดู <a class="support-payment-textlink" href="#support-payment">วิธีติดต่อแอดมินและสนับสนุน</a> ในหมวดด้านล่าง</p></details>
  <details class="faq"><summary>เมื่อสิทธิ์หมดอายุ บ้านจะเป็นอย่างไร?</summary><p>นอกเขต Safe Zone หรือการป้องกันอื่นที่ยังใช้ได้ ให้เตรียมพร้อมกลับสู่กฎ PvP ตามปกติ จัดการของและเตรียมฐานไว้ก่อนครบเวลา</p></details>
 </section>
 
@@ -131,7 +173,13 @@
 
 <section class="section wrap" id="donate">
  <div class="section-heading"><span class="eyebrow">SUPPORT THE SERVER</span><h2>สนับสนุนโลกใบนี้</h2><p>เล่นฟรีได้ทุกคน การสนับสนุนช่วยค่าไฟ ค่าอุปกรณ์ และการดูแลระยะยาว ไม่ใช่เงินเพื่อชนะคนอื่น</p></div>
- <div class="support-banner"><div><span class="badge">ไม่มีบังคับจ่าย</span><h3>เลือกแบบที่ตรงกับสไตล์การเล่น</h3><p>สิทธิ์ PvE สำหรับสายสร้าง · VIP สำหรับความสะดวกด้านการเลี้ยงสัตว์ · แพ็กเกจไดโนสำหรับผู้เล่นที่อยากเริ่มต้นสายเพาะพันธุ์ ทั้งสามประเภทแยกกัน</p></div><div class="support-mark">♥</div></div>
+ <div class="support-banner"><div><h3>มาอยู่ในโลกใบนี้ด้วยกันนาน ๆ นะ</h3><p>อยากให้ที่นี่เป็นบ้านของคนรัก ARK ได้เล่นกับเพื่อนใหม่ สร้างเรื่องราว และช่วยกันดูแลชุมชน ใครอยากช่วยค่าไฟหรือค่าเครื่องก็ขอบคุณจากใจ ทุกคนยังเข้ามาเล่นฟรีได้เหมือนเดิม</p><a class="button secondary support-pay-jump" href="#support-payment">วิธีสนับสนุนและยืนยันสิทธิ์</a></div><div class="support-mark">♥</div></div>
+ 
+ <aside class="support-community-discord" aria-label="Discord ชุมชน">
+  <div><h3>มารู้จักกันใน Discord</h3><p>หาเพื่อนเล่น นัดทำกิจกรรม พูดคุยกัน หรือสอบถามสิทธิ์ต่าง ๆ กับ RayTBRP (raytbrp) ทาง DM ส่วนตัวก่อนโอนทุกครั้ง</p></div>
+  <a id="discord-payment-contact" href="https://discord.gg/ZD5kxct4T" target="_blank" rel="noopener noreferrer">เข้าชุมชน Discord</a>
+ </aside>
+ <div class="support-tier-readiness"><strong>ตรวจสอบความพร้อมกับแอดมินก่อนชำระทุกแพ็ก</strong> ระบบแต้มและสิทธิ์ VIP เปิดใช้งานแล้ว ส่วนคำสั่งช่วยเพาะพันธุ์ การรับไดโนอัตโนมัติ และร้านค้าในเมืองยังอยู่ระหว่างพัฒนา สำหรับสิทธิ์ PvE, VIP หรือแพ็กไดโน กรุณาทัก DM ส่วนตัวถึง RayTBRP เพื่อยืนยันข้อมูลและความพร้อมของแพ็กก่อนโอน</div>
  <div class="subheading"><h3>แพ็กเกจป้องกัน PvE</h3><span class="pill muted">สิทธิ์ป้องกันส่วนบุคคล</span></div>
  <div class="package-grid">
   <article class="package"><span class="pack-num">PVE 01</span><div class="duration">7 <small>วัน</small></div><p>ลองใช้ชีวิตสายสร้าง<br>หนึ่งสัปดาห์</p><div class="pack-price"><strong>159</strong><span>บาท</span></div></article>
@@ -139,8 +187,8 @@
   <article class="package"><span class="pack-num">PVE 03</span><div class="duration">21 <small>วัน</small></div><p>ขยายฐานและเตรียมทรัพยากร<br>สามสัปดาห์</p><div class="pack-price"><strong>359</strong><span>บาท</span></div></article>
   <article class="package"><span class="pack-num">PVE 04</span><div class="duration">28 <small>วัน</small></div><p>เวลาสร้างระยะยาว<br>สี่สัปดาห์</p><div class="pack-price"><strong>400</strong><span>บาท</span></div></article>
  </div>
- <div class="steps"><h3>วิธีรับสิทธิ์ PvE</h3><ol><li><strong>ติดต่อแอดมินในเกม</strong><span>ยืนยันข้อมูลแพ็กและชื่อตัวละครให้ตรง</span></li><li><strong>แอดมินมอบสิทธิ์</strong><span>ไม่ต้องให้รหัสผ่าน Steam หรือรหัสเซิร์ฟ</span></li><li><strong>ผู้เล่นกดรับเอง</strong><span>พิมพ์ /package1, /package2, /package3 หรือ /package4 ตามแพ็กที่ได้รับ</span></li><li><strong>เช็กวันคงเหลือ</strong><span>/tpack1 – /tpack4 หรือ /package</span></li></ol></div>
- <div class="vip-feature"><div><span class="badge badge-gold">VIP MEMBERSHIP</span><h3>VIP สำหรับคนรักไดโน</h3><p>รับแต้มเพิ่ม 3 เท่า และสิทธิ์ใช้คำสั่งช่วยดูแลสัตว์ของตัวเองหรือของในเผ่า <strong class="no-pve">VIP ไม่รวมสิทธิ์ PvE</strong> ผู้เล่น VIP ยังคงอยู่ภายใต้กฎ PvP ตามปกติ เว้นแต่มีสิทธิ์ PvE แยกต่างหาก</p><a href="#vip" class="button secondary">ดูคำสั่ง VIP</a></div><div class="vip-stat"><span>VIP POINTS / 30 นาที</span><strong>+6</strong><small>เทียบกับผู้เล่นปกติ +2</small></div></div>
+ <div class="steps"><h3>วิธีรับสิทธิ์ PvE</h3><ol><li><strong>ติดต่อแอดมินก่อนโอน</strong><span>ยืนยันข้อมูลแพ็ก ความพร้อมใช้งาน และชื่อตัวละครให้ตรง</span></li><li><strong>แอดมินยืนยันหลังตรวจสอบ</strong><span>เมื่อเปิดบริการและยืนยันแพ็กแล้ว แอดมินจึงมอบสิทธิ์</span></li><li><strong>ผู้เล่นกดรับเอง</strong><span>พิมพ์ /package1, /package2, /package3 หรือ /package4 ตามแพ็กที่ได้รับ</span></li><li><strong>เช็กวันคงเหลือ</strong><span>/tpack1 – /tpack4 หรือ /package</span></li></ol></div>
+ <div class="vip-feature"><div><span class="badge badge-gold">VIP MEMBERSHIP</span><h3>VIP สำหรับคนรักไดโน</h3><p>ผู้สนับสนุน VIP รับแต้มเพิ่ม 3 เท่า ส่วนคำสั่งช่วยดูแลสัตว์และเพาะพันธุ์ของตัวเองหรือของในเผ่ายังอยู่ระหว่างพัฒนา <strong class="no-pve">VIP ไม่รวมสิทธิ์ PvE</strong> ผู้เล่น VIP ยังคงอยู่ภายใต้กฎ PvP ตามปกติ เว้นแต่มีสิทธิ์ PvE แยกต่างหาก</p><a href="#vip" class="button secondary">ดูคำสั่ง VIP</a> <a href="#support-payment" class="button secondary">วิธีสนับสนุน</a></div><div class="vip-stat"><span>VIP POINTS / 30 นาที</span><strong>+6</strong><small>เทียบกับผู้เล่นปกติ +2</small></div></div>
  <div class="vip-price-grid">
  <article class="package tier-gold"><span class="pack-num">VIP 01</span><div class="duration">3 <small>วัน</small></div><p>ทดลองความสะดวกของสมาชิก</p><div class="pack-price"><strong>79</strong><span>บาท</span></div></article>
  <article class="package tier-gold"><span class="pack-num">VIP 02</span><div class="duration">7 <small>วัน</small></div><p>เหมาะกับการเล่นระยะสั้น</p><div class="pack-price"><strong>159</strong><span>บาท</span></div></article>
@@ -148,29 +196,55 @@
  </div>
  <div class="subheading"><h3>แพ็กเกจไดโนเสาร์</h3><span class="pill muted">เลือกชนิดและเพศได้</span></div>
  <article class="dino-pack">
-   <div class="dino-pack-copy"><span class="badge">DINOSAUR STARTER</span><h3>ไดโนเลเวล 400 · 3 ตัว</h3><p>เลือกไดโนเสาร์และเพศตามต้องการเพื่อผสมพันธุ์หรือพัฒนาสายพันธุ์ของตัวเอง แอดมินจะจัดสัตว์เลเวล 400 เป็นพื้นฐานเริ่มต้นให้ตามชนิดและเพศที่ยืนยัน</p>
-   <ul><li>ได้รับ Cryopod 3 ชิ้น บรรจุไดโน 3 ตัว</li><li>เลือกชนิดและเพศของสัตว์แต่ละตัวได้ตามที่แอดมินยืนยัน</li><li>เลเวล 400 เป็นระดับเริ่มต้น ไม่รับประกันค่าสเตตัสหรือ Mutation ตามต้องการ</li></ul><div class="dino-price">ราคาแพ็กเกจ: รอประกาศ</div></div>
+   <div class="dino-pack-copy"><span class="badge">DINOSAUR STARTER</span><h3>ไดโนเลเวล 400 · 3 ตัว</h3><p>เลือกไดโนเสาร์และเพศตามต้องการเพื่อผสมพันธุ์หรือพัฒนาสายพันธุ์ของตัวเอง แอดมินจะจัดสัตว์เลเวล 400 ให้ด้วยตนเองตามชนิดและเพศที่ตกลงกัน กรุณาทัก DM ส่วนตัวถึง RayTBRP เพื่อยืนยันความพร้อมก่อนโอน ระบบรับไดโนอัตโนมัติยังอยู่ระหว่างพัฒนา</p>
+   <ul><li>ได้รับ Cryopod 3 ชิ้น บรรจุไดโน 3 ตัว</li><li>เลือกชนิดและเพศของสัตว์แต่ละตัวได้ตามที่แอดมินยืนยัน</li><li>เลเวล 400 เป็นระดับเริ่มต้น ไม่รับประกันค่าสเตตัสหรือ Mutation ตามต้องการ</li></ul><div class="dino-price">ราคาแพ็กเกจ: 359 บาท</div></div>
    <div class="market-note" style="margin:0"><span class="badge">เลือกสัตว์ได้ตามต้องการ</span><h3>ตัวอย่างไดโนที่เลือกได้</h3><p>Gacha · Shadowmane · Rock Drake</p><p class="small-text">3 ตัว เลเวล 400 พร้อม Cryopod ตามชนิดและเพศที่ยืนยันกับแอดมิน</p></div>
  </article>
- <div class="notice"><span class="notice-label">Discord</span><p>ติดต่อแอดมิน RayTBRP (raytbrp) ทาง Discord ก่อนโอน หากส่งสลิปให้ส่งทาง DM ส่วนตัวเท่านั้น ไม่โพสต์ในห้องสาธารณะ</p><a class="button primary" href="https://discord.gg/ZD5kxct4T" target="_blank" rel="noopener noreferrer">เข้าชุมชน Discord</a></div>
- <div class="notice"><span class="notice-label">การรับสิทธิ์</span><p>ราคาและรายละเอียดเป็นข้อมูลแพ็กเกจตามที่แจ้งไว้ กรุณาติดต่อแอดมินเพื่อยืนยันความพร้อมและช่องทางรับสิทธิ์ก่อนชำระเงิน ระบบ VIP และแพ็กไดโนยังไม่เปิดรับเงินจริง การสนับสนุนไม่ให้สิทธิ์เหนือกฎเซิร์ฟ และไม่ใช่การซื้อขายสิทธิ์แอดมิน</p></div>
+ 
+ <article class="support-payment" id="support-payment" aria-labelledby="support-payment-title">
+  <div class="support-payment-head">
+   <span class="badge">VOLUNTARY SUPPORT · PROMPTPAY</span>
+   <h3 id="support-payment-title">ช่องทางสนับสนุนเซิร์ฟเวอร์</h3>
+   <p><strong>เล่นฟรี</strong> หากต้องการช่วยค่าไฟ ค่าอุปกรณ์ หรือการดูแลเซิร์ฟโดยไม่รับสิทธิ์พิเศษ ก็สามารถแจ้งแอดมินได้ การสนับสนุนเป็นความสมัครใจและไม่ทำให้ได้รับ VIP หรือ PvE โดยอัตโนมัติ</p>
+  </div>
+  <figure class="support-pay-qr">
+   <span class="badge">พร้อมเพย์ · ติดต่อก่อนโอน</span>
+   <img src="promptpay-support.jpeg" width="885" height="1200" loading="lazy" decoding="async" alt="QR พร้อมเพย์สำหรับสนับสนุนเซิร์ฟเวอร์ ใช้หลังจากแอดมินยืนยัน">
+   <figcaption>ใช้ QR นี้เฉพาะเมื่อแอดมินยืนยันแล้วว่าให้สนับสนุนได้ ตรวจสอบผู้รับและยอดเงินในแอปธนาคารก่อนยืนยันทุกครั้ง</figcaption>
+  </figure>
+  <div class="support-payment-instructions">
+   <h4>ติดต่อแอดมินก่อนโอน</h4>
+   <ol>
+    <li><div><strong>ทักแอดมินก่อน</strong> แจ้งชื่อผู้เล่น/ชื่อตัวละคร และระบุว่าต้องการสนับสนุนทั่วไปหรือแพ็ก PvE / VIP / ไดโนเสาร์ที่สนใจ โดยทัก DM ส่วนตัวถึง RayTBRP (raytbrp)</div></li>
+    <li><div><strong>รอการยืนยันความพร้อมและยอด</strong> เฉพาะเมื่อแอดมินยืนยันช่องทางและแพ็กนั้นพร้อมใช้งานแล้วจึงค่อยโอน ไม่ต้องโอนล่วงหน้าเพื่อจองสิทธิ์</div></li>
+    <li><div><strong>ส่งสลิปแบบส่วนตัว</strong> หลังแอดมินยืนยัน ให้ส่งสลิปและชื่อตัวละครทาง DM ถึง RayTBRP (raytbrp) เท่านั้น หากส่ง DM ไม่ได้ให้พิมพ์ขอติดต่อแอดมินในห้องติดต่อแอดมิน ห้ามโพสต์สลิปในห้องสาธารณะ</div></li>
+    <li><div><strong>รอแอดมินตรวจสอบ</strong> การโอนไม่ใช่ระบบเปิดสิทธิ์อัตโนมัติ แอดมินจะตรวจสลิปและแจ้งผล ก่อนอธิบายวิธีรับสิทธิ์ตามแพ็กที่ยืนยัน</div></li>
+   </ol>
+   <div class="support-pay-discord"><span>ติดต่อ:</span><a href="https://discord.gg/ZD5kxct4T" target="_blank" rel="noopener noreferrer">เข้าชุมชน Discord แล้วทัก RayTBRP (raytbrp) ทาง DM</a></div>
+   <p class="support-pay-caution"><strong>สำคัญ:</strong> หากยังไม่ได้รับการยืนยันจากแอดมิน กรุณายังไม่โอนเพื่อซื้อแพ็กใด ๆ ไม่ต้องเปิดเผยรหัสผ่าน Steam รหัส OTP หรือข้อมูลบัญชีเกมให้บุคคลอื่น</p>
+  </div>
+ </article>
+ <div class="notice"><span class="notice-label">การรับสิทธิ์</span><p>ระบบแต้มและสิทธิ์ VIP เปิดใช้งานแล้ว ส่วนคำสั่งช่วยเพาะพันธุ์ ระบบส่งไดโนอัตโนมัติ และร้านค้ายังอยู่ระหว่างพัฒนา กรุณาทัก DM ส่วนตัวถึง RayTBRP เพื่อยืนยันความพร้อมและรายละเอียดของแพ็กก่อนโอน การสนับสนุนไม่ให้สิทธิ์เหนือกฎเซิร์ฟ ไม่ใช่การซื้อขายสิทธิ์แอดมิน และไม่ได้เปิดสิทธิ์อัตโนมัติ</p></div>
 </section>
 
 <section class="section shade" id="vip"><div class="wrap">
- <div class="section-heading"><span class="eyebrow">VIP COMMANDS</span><h2>คู่มือแต้ม & คำสั่ง VIP</h2><p>ระบบที่กำลังพัฒนาเพื่อให้ดูแลสัตว์ได้สะดวกขึ้น ไม่ใช้เพื่อรบกวนผู้เล่นอื่น</p><span class="pill muted">ยังไม่เปิดใช้บนเซิร์ฟจริง</span></div>
+ <div class="section-heading"><span class="eyebrow">VIP COMMANDS</span><h2>คู่มือแต้ม & คำสั่ง VIP</h2><p>ระบบแต้มและสิทธิ์ VIP เปิดใช้งานแล้ว ส่วนคำสั่งช่วยดูแลสัตว์และเพาะพันธุ์ยังอยู่ระหว่างพัฒนา ไม่ใช้เพื่อรบกวนผู้เล่นอื่น</p><span class="pill muted">แต้มและสิทธิ์เปิดใช้ · คำสั่งเพาะพันธุ์อยู่ระหว่างพัฒนา</span></div>
  <div class="points-grid"><article class="point-card"><span class="overline">STANDARD</span><h3>ผู้เล่นทั่วไป</h3><div class="point-number">+2 <small>แต้ม / 30 นาที</small></div></article><article class="point-card vip"><span class="overline">VIP</span><h3>ผู้สนับสนุน VIP</h3><div class="point-number">+6 <small>แต้ม / 30 นาที</small></div></article></div>
- <div class="command-head"><h3>แผนคำสั่ง</h3><label class="search"><span aria-hidden="true">⌕</span><input id="command-search" type="search" placeholder="ค้นหาคำสั่ง / คำอธิบาย" aria-label="ค้นหาคำสั่ง VIP"></label></div>
+ <div class="command-head"><h3>คำสั่งและแผนพัฒนา</h3><label class="search"><span aria-hidden="true">⌕</span><input id="command-search" type="search" placeholder="ค้นหาคำสั่ง / คำอธิบาย" aria-label="ค้นหาคำสั่ง VIP"></label></div>
  <div id="command-list" class="command-list">
- <article class="command-item" data-key="package vip1 รับสิทธิ์"><div><code>/package vip1</code><h3>รับสถานะ VIP</h3><p>หลังแอดมินมอบให้ด้วยชื่อที่ตรงกับตัวละคร</p></div><span class="tag">สิทธิ์</span></article>
- <article class="command-item" data-key="tvip ตรวจ สถานะ vip"><div><code>/tvip</code><h3>เช็กสถานะ VIP</h3><p>ดูสิทธิ์และเวลาคงเหลือเมื่อระบบเปิดใช้</p></div><span class="tag">สิทธิ์</span></article>
- <article class="command-item" data-key="points แต้ม ยอด"><div><code>/points</code><h3>ตรวจสอบแต้ม</h3><p>ดูยอดสะสมจากเวลาออนไลน์ (ชื่อคำสั่งตามแผน)</p></div><span class="tag">แต้ม</span></article>
- <article class="command-item" data-key="cg change gender เปลี่ยนเพศ ไดโน"><div><code>/cg</code><h3>เปลี่ยนเพศไดโน</h3><p>แผนเปลี่ยนเพศสัตว์ที่เล็งอยู่ เฉพาะสัตว์ที่มีสิทธิ์จัดการและผ่านเงื่อนไขความปลอดภัย</p></div><span class="tag">รอทดสอบ</span></article>
- <article class="command-item" data-key="breed ผสมพันธุ์ cooldown"><div><code>/breed</code><h3>ข้ามเวลารอผสมพันธุ์</h3><p>เฉพาะสัตว์ที่เลี้ยงไว้และเป็นของตัวเองหรือในเผ่า</p></div><span class="tag">ไดโน</span></article>
- <article class="command-item" data-key="gestate ตั้งท้อง gestation"><div><code>/gestate</code><h3>ข้ามเวลาตั้งท้อง</h3><p>เฉพาะไดโนของตัวเองหรือในเผ่าที่กำลังตั้งท้อง</p></div><span class="tag">ไดโน</span></article>
- <article class="command-item" data-key="mature โต maturation"><div><code>/mature</code><h3>โตเต็มวัยทันที</h3><p>เฉพาะลูกไดโนที่เป็นของตัวเองหรือในเผ่า</p></div><span class="tag">ไดโน</span></article>
- <article class="command-item" data-key="hatch ฟักไข่ egg"><div><code>/hatch</code><h3>ฟักไข่ทันที</h3><p>เฉพาะไข่ที่ผู้ใช้มีสิทธิ์จัดการและตรวจความเป็นเจ้าของได้</p></div><span class="tag">ไข่</span></article>
+ <article class="command-item" data-key="vip1 รับสิทธิ์ vip 3 วัน"><div><code>/vip1</code><h3>รับ VIP 3 วัน</h3></div><span class="tag">สิทธิ์</span></article>
+ <article class="command-item" data-key="vip2 รับสิทธิ์ vip 7 วัน"><div><code>/vip2</code><h3>รับ VIP 7 วัน</h3></div><span class="tag">สิทธิ์</span></article>
+ <article class="command-item" data-key="vip3 รับสิทธิ์ vip 30 วัน"><div><code>/vip3</code><h3>รับ VIP 30 วัน</h3></div><span class="tag">สิทธิ์</span></article>
+ <article class="command-item" data-key="tvip ตรวจ สถานะ vip"><div><code>/tvip</code><h3>เช็กสถานะ VIP</h3></div><span class="tag">สิทธิ์</span></article>
+ <article class="command-item" data-key="point แต้ม ยอด"><div><code>/point</code><h3>ตรวจสอบแต้ม</h3></div><span class="tag">แต้ม</span></article>
+ <article class="command-item" data-key="cg change gender เปลี่ยนเพศ ไดโน"><div><code>/cg</code><h3>เปลี่ยนเพศไดโน</h3></div><span class="tag">รอพัฒนา</span></article>
+ <article class="command-item" data-key="resetmate ผสมพันธุ์ cooldown"><div><code>/resetmate</code><h3>รีเซ็ตเวลารอผสมพันธุ์</h3></div><span class="tag">รอพัฒนา</span></article>
+ <article class="command-item" data-key="givebirth คลอด ตั้งท้อง"><div><code>/givebirth</code><h3>ให้ไดโนคลอดลูก</h3></div><span class="tag">รอพัฒนา</span></article>
+ <article class="command-item" data-key="mature โต maturation"><div><code>/mature</code><h3>โตเต็มวัยทันที</h3></div><span class="tag">รอพัฒนา</span></article>
+ <article class="command-item" data-key="hatch ฟักไข่ egg"><div><code>/hatch</code><h3>ฟักไข่ทันที</h3></div><span class="tag">รอพัฒนา</span></article>
+ <article class="command-item" data-key="mutate กลายพันธุ์ mutation บรรพบุรุษ 10 เมตร"><div><code>/mutate</code><h3>กลายพันธุ์ในรัศมี 10 เมตร</h3></div><span class="tag">รอพัฒนา</span></article>
  </div><p id="empty" class="empty" hidden>ไม่พบคำสั่งที่ตรงกับการค้นหา</p>
- <div class="notice"><span class="notice-label">กติกา VIP</span><p>ห้ามใช้งานกับสัตว์หรือไข่ของคนอื่น ห้ามแสวงประโยชน์จากข้อผิดพลาดหรือทำซ้ำเพื่อแลกแต้ม/ทรัพยากร และห้ามใช้คำสั่งเพื่อหลบข้อจำกัด PvP ชื่อคำสั่งและเงื่อนไขสุดท้ายจะประกาศเมื่อทดสอบแล้ว</p></div>
+ <div class="notice"><span class="notice-label">กติกา VIP</span><p>ห้ามใช้งานกับสัตว์หรือไข่ของคนอื่น ห้ามแสวงประโยชน์จากข้อผิดพลาดหรือทำซ้ำเพื่อแลกแต้ม/ทรัพยากร และห้ามใช้คำสั่งเพื่อหลบข้อจำกัด PvP คำสั่งเกี่ยวกับไดโนทั้งหกคำสั่งอยู่ระหว่างพัฒนา ยังใช้ไม่ได้บนเซิร์ฟจริง</p></div>
 </div></section>
 
 <section class="section wrap" id="start">
@@ -183,6 +257,15 @@
  <details class="faq"><summary>เข้าเซิร์ฟแล้วขึ้น Mod mismatch?</summary><p>ตรวจว่าสมัครม็อดทั้งสองรายการใน Steam Workshop แล้ว รอให้ดาวน์โหลดครบ ปิดและเปิดเกมใหม่ แล้วลอง Join อีกครั้ง หากยังพบปัญหาให้แจ้งแอดมินพร้อมข้อความผิดพลาด</p></details>
 </section>
 </main>
+
+<aside class="footer-support" id="footer-support" aria-labelledby="footer-support-title">
+ <div class="footer-support-inner">
+  <h2 id="footer-support-title">สนับสนุนเซิร์ฟคนไทยกันเองได้ที่</h2>
+  <img src="promptpay-support.jpeg" width="885" height="1200" loading="lazy" decoding="async" alt="QR พร้อมเพย์สำหรับสนับสนุนเซิร์ฟคนไทย">
+  <p>ช่วยค่าไฟและค่าเครื่องได้ตามความสมัครใจ ขอบคุณทุกคนที่เข้ามาเล่นด้วยกัน</p>
+  <p>ต้องการแพ็กเกจหรือสอบถามการโอน <a href="https://discord.gg/ZD5kxct4T" target="_blank" rel="noopener noreferrer">ติดต่อ RayTBRP ทาง Discord ส่วนตัวก่อน</a></p>
+ </div>
+</aside>
 <footer><div class="wrap footer-grid"><div class="brand"><img src="ark-dragon-crest.png" width="54" height="54" alt=""><div><strong>THAILAND OLD SCHOOL RPG</strong><small>สู้เมื่ออยากสู้ สร้างเมื่ออยากสร้าง</small></div></div><div class="footer-copy"><span>Community server</span><span>อัปเดต 27 ธ.ค. 2569</span></div><a href="#home">กลับขึ้นด้านบน</a></div></footer>
 <div id="toast" role="status" aria-live="polite"></div>
 <script src="app.js"></script>
