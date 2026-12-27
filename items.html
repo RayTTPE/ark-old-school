@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101419">
+<meta name="description" content="แคตตาล็อกไอเทมโรงตีเหล็ก ARK Survival Evolved Thailand RPG OLD SCHOOL X100 ราคาที่กำลังพัฒนา">
+<title>โรงตีเหล็ก · ARK OLD SCHOOL RPG</title>
+<link rel="icon" href="crest.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=primal-chroma-1">
+<link rel="stylesheet" href="market.css?v=market-1">
+<style>
+#smith-market{min-height:100vh}#smith-market .market-hero{position:relative;overflow:hidden;isolation:isolate;text-align:left;padding:58px 28px 48px;border-bottom:1px solid #8e795c;background:var(--grain),radial-gradient(ellipse at 90% 20%,#9b5b2f54,transparent 52%),linear-gradient(110deg,#2a231f,#152b33)}
+#smith-market .market-hero::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:repeating-linear-gradient(132deg,transparent 0,transparent 47px,#fff1 48px,#fff1 49px,transparent 50px,transparent 97px);opacity:.6}
+#smith-market .market-hero .wrap{padding:0}
+#smith-market .market-hero h1{font-size:clamp(2rem,6vw,4rem);max-width:900px;line-height:1.13;font-weight:900;margin:14px 0}
+#smith-market .market-hero p{max-width:800px}
+#smith-market .market-hero .hero-tags{margin-top:18px;gap:14px}
+#smith-market .market-wrap{max-width:1240px;margin:0 auto;padding:40px 24px 54px}
+#smith-market .market-note{margin:0 0 20px;padding:15px 18px;border:1px solid #a28556;border-radius:7px;background:#332b206e;color:var(--text,#f6f2e8);line-height:1.65}
+#smith-market .market-note code{color:#ffcd86;overflow-wrap:anywhere}
+#smith-market .market-note strong{color:#ffd494}
+#smith-market .market-controls{display:grid;grid-template-columns:minmax(240px,1.6fr) repeat(3,minmax(135px,1fr)) 112px;gap:10px;align-items:end;margin-bottom:18px;padding:18px;border:1px solid #53636a;border-radius:10px;background:#101c24d9}
+#smith-market .market-controls label{display:flex;flex-direction:column;gap:5px;font-weight:700;font-size:.85rem;color:var(--text)}
+#smith-market input,#smith-market select{height:46px;padding:8px 11px;color:#f0eee8;background:#18252e;border:1px solid #607784;border-radius:5px;min-width:0;max-width:100%;font:inherit}
+#smith-market input::placeholder{color:#b4c2c6}#smith-market select option{background:#18252e}
+#smith-market .market-controls small{font-size:.75rem;color:var(--muted)}
+#smith-market .catalog-summary{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;color:var(--muted)}
+#smith-market .catalog-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+#smith-market .catalog-card{min-width:0;position:relative;display:flex;flex-direction:column;overflow:hidden;padding:14px;border-radius:9px;border:1px solid #51606a;background:linear-gradient(145deg,#27343d,#18232a);box-shadow:0 8px 18px #0002}
+#smith-market .catalog-card h3{font-size:1rem;font-weight:800;line-height:1.45;overflow-wrap:anywhere;margin:8px 0 4px}
+#smith-market .catalog-art{display:grid;place-items:center;position:relative;isolation:isolate;overflow:hidden;aspect-ratio:2.38/1;min-height:88px;border:1px solid #7c92986f;border-radius:5px;background:radial-gradient(ellipse at 30% 20%,var(--card-accent),#17242e 73%);color:#f0eee2}
+#smith-market .catalog-art::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(125deg,#fff0 0 25px,#eaeaea17 26px 27px,#fff0 28px 53px)}
+#smith-market .catalog-art svg{height:82%;width:auto;max-width:65%;filter:drop-shadow(0 3px 7px #0009)}
+#smith-market .item-category{display:inline-block;align-self:flex-start;color:#c7e7e4;font-size:.75rem;font-weight:700;margin:8px 0 0}
+#smith-market .catalog-link{display:inline-flex;font-size:.79rem;color:#b1dcef;text-decoration:underline;text-underline-offset:3px;align-self:flex-start;margin:5px 0 9px}
+#smith-market .catalog-price{margin-top:auto;display:flex;flex-direction:column;padding:8px 10px;border:1px solid #a48a587d;border-radius:5px;background:#28251e7d;color:#ffda9a;font-size:.85rem;text-align:left}
+#smith-market .catalog-price strong{font-size:1.3rem;line-height:1.25;color:#ffd08a}
+#smith-market .catalog-price span{line-height:1.35;font-size:.77rem;color:#d6d4c8}
+#smith-market .catalog-card[aria-disabled="true"]{background:linear-gradient(145deg,#323339,#20252a);border-color:#575c64}
+#smith-market .catalog-card[aria-disabled="true"] .catalog-price{border-color:#8a778066;background:#2a272b;color:#f2cabf}
+#smith-market .catalog-card[aria-disabled="true"] .catalog-price strong{font-size:1rem;color:#e7bbad}
+#smith-market .catalog-actions{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+#smith-market .catalog-actions code{display:block;min-height:39px;padding:8px;border-radius:5px;border:1px solid #536c7a;color:#cbe8f7;background:#101a22;font:600 .81rem/1.3 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+#smith-market .catalog-actions button{width:100%;min-height:40px;padding:7px 10px;font-size:.84rem}
+#smith-market .market-pagination{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin:26px 0}
+#smith-market .market-pagination button:disabled{opacity:.4;cursor:default;transform:none}
+#smith-market .empty-state{grid-column:1/-1;border:1px dashed #6d808e;padding:45px 18px;text-align:center;border-radius:8px}
+#smith-market .data-provenance{padding-top:18px;border-top:1px solid #52616a;font-size:.85rem;color:var(--muted)}
+#smith-market .data-provenance a{text-decoration:underline;color:#bddeed}
+#smith-market .item-icons-note{margin:8px 0 0}
+@media(max-width:1000px){#smith-market .market-controls{grid-template-columns:repeat(3,minmax(0,1fr))}#smith-market .market-controls label:first-child{grid-column:span 2}#smith-market .catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){#smith-market .market-wrap{padding:26px 15px}#smith-market .market-hero{padding:41px 17px 33px}#smith-market .market-controls{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px}#smith-market .market-controls label:first-child{grid-column:1/-1}#smith-market .catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#smith-market .catalog-card{padding:10px}#smith-market .catalog-art{min-height:76px;aspect-ratio:1.8}#smith-market .catalog-card h3{font-size:.92rem}}
+@media(max-width:360px){#smith-market .market-pagination{gap:6px}#smith-market .catalog-grid{grid-template-columns:1fr}}
+</style>
+<script src="items-data.js?v=market-1" defer></script>
+</head>
+<body>
+<a class="skip" href="#catalog">ข้ามไปยังรายการไอเทม</a>
+<header class="topbar">
+  <a href="index.html#home" class="brand"><img src="crest.svg" alt="" width="50" height="50"><span><strong>OLD SCHOOL<span class="gold"> RPG</span></strong><small>THAILAND · ARK X100</small></span></a>
+  <button id="menu" class="menu" aria-expanded="false" aria-controls="nav" type="button">เมนู ☰</button>
+  <nav id="nav" aria-label="เมนูหลัก"><a href="index.html#home">หน้าแรก</a><a href="index.html#safe">Safe Zone</a><a href="animals.html">ร้านสัตว์ (อยู่ระหว่างพัฒนา)</a><a href="items.html" class="nav-cta active" aria-current="page">โรงตีเหล็ก (อยู่ระหว่างพัฒนา)</a></nav>
+</header>
+<main id="smith-market">
+<section class="market-hero">
+  <div class="wrap">
+    <span class="pill"><span class="small-circle" aria-hidden="true"></span> อยู่ระหว่างพัฒนา · POINTS MARKET</span>
+    <h1>โรงตีเหล็ก <span class="display-gold">OLD SCHOOL</span></h1>
+    <p>แคตตาล็อกไอเทม ARK: Survival Evolved สำหรับผู้รอดชีวิต จัดหมวดหมู่ ค้นหาสิ่งที่ต้องการและดูราคาต่อหน่วยด้วยแต้มในเกม</p>
+    <div class="hero-tags"><span>◈ 2–30 แต้มต่อชิ้น</span><span>⚒ โรงตีเหล็กใน Safe Zone</span><span>ฟรีสำหรับทุกผู้เล่น</span></div>
+    <div class="hero-actions"><a href="#catalog" class="button primary">ดูรายการไอเทม</a><a href="index.html#home" class="button secondary">กลับหน้าแรก</a></div>
+  </div>
+</section>
+<section id="catalog" class="market-wrap" aria-label="รายการไอเทม">
+  <div class="market-note"><strong>อยู่ระหว่างพัฒนา —</strong> เมื่อระบบเปิดใช้ ให้ซื้อในโซนโรงตีเหล็กด้วย <code>/buy ชื่อไอเทม</code> และต่อจำนวนท้ายชื่อ เช่น <code>/buy MetalIngot5</code> · Wood และ Stone ให้ฟาร์มเองตามปกติ · ราคาด้านล่างคือราคาต่อหนึ่งหน่วยที่เสนอสำหรับการทดสอบ</div>
+  <div class="market-controls">
+    <label>ค้นหาไอเทม<input id="item-search" type="search" placeholder="Metal Ingot, Narcotic, Tek…" autocomplete="off"></label>
+    <label>หมวดหมู่<select id="item-group"><option value="all">ทุกหมวดหมู่</option></select></label>
+    <label>รายการ<select id="item-status"><option value="available">ราคาที่เสนอขาย</option><option value="all">ทั้งหมด + รายการสงวน</option><option value="reserved">รายการสงวน</option></select></label>
+    <label>เรียงตาม<select id="item-sort"><option value="name">ชื่อ A–Z</option><option value="name-desc">ชื่อ Z–A</option><option value="price">ราคาต่ำ → สูง</option><option value="price-desc">ราคาสูง → ต่ำ</option></select></label>
+    <label>จำนวน<input id="item-quantity" type="number" inputmode="numeric" min="1" max="9999" step="1" value="1" aria-label="จำนวนที่ใช้คำนวณราคา"></label>
+  </div>
+  <div class="catalog-summary"><p id="item-summary" role="status" aria-live="polite">กำลังโหลดแคตตาล็อก…</p><p>แต้มในเกมเท่านั้น · ไม่มีการชำระเงินจริง</p></div>
+  <div id="item-list" class="catalog-grid"></div>
+  <nav class="market-pagination" aria-label="หน้าแคตตาล็อก">
+    <button class="button secondary" id="item-prev" type="button">ก่อนหน้า</button>
+    <span id="item-page" aria-live="polite">1 / 1</span>
+    <button class="button secondary" id="item-next" type="button">ถัดไป</button>
+  </nav>
+  <p id="item-copy" role="status" aria-live="polite"></p>
+  <noscript><p>โปรดเปิด JavaScript เพื่อใช้งานตัวค้นหาและคำนวณแต้มในแคตตาล็อก</p></noscript>
+  <aside class="data-provenance">
+    <p>ชื่อและคลาสอ้างอิงจาก <a href="https://ark.wiki.gg/wiki/Item_IDs" target="_blank" rel="noopener noreferrer">ARK Official Community Wiki – Item IDs</a> รวม DLC ของ Survival Evolved; ไม่นับม็อดหรือไอเทมเฉพาะ Ascended และยังต้องทดสอบบนคลัสเตอร์ของเรา</p>
+    <p id="item-source-count"></p>
+    <p class="item-icons-note">สัญลักษณ์ในแคตตาล็อกเป็นภาพกราฟิกที่ออกแบบเองตามหมวดหมู่ ไม่ใช่ภาพไอเทมจากเกม · แตะ “ภาพจริงและข้อมูล” เพื่อดูไอเทมบน Wiki</p>
+  </aside>
+</section>
+</main>
+<footer><div class="wrap"><div class="footer-grid"><span>THAILAND OLD SCHOOL RPG · Community Server</span><a href="index.html#home">กลับหน้าแรก ↑</a></div></div></footer>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+ const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+ menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});
+ const data=window.ARK_ITEMS, list=document.getElementById('item-list'),summary=document.getElementById('item-summary'),search=document.getElementById('item-search'),group=document.getElementById('item-group'),status=document.getElementById('item-status'),sort=document.getElementById('item-sort'),qty=document.getElementById('item-quantity'),prev=document.getElementById('item-prev'),next=document.getElementById('item-next'),pageLabel=document.getElementById('item-page'),copyStatus=document.getElementById('item-copy');
+ if(!data){summary.textContent='โหลดข้อมูลไม่สำเร็จ กรุณารีเฟรชหน้า';return}
+ const groups=data.groups, rows=data.items, perPage=32;
+ const counts={};rows.forEach(x=>counts[x.g]=(counts[x.g]||0)+1);
+ for(const [key,label] of Object.entries(groups)){if(counts[key]){let o=document.createElement('option');o.value=key;o.textContent=label+' ('+counts[key]+')';group.append(o)}}
+ const available=rows.filter(x=>x.p!==null).length;
+ document.getElementById('item-source-count').textContent='ประมวลผลจาก '+data.rawCount.toLocaleString('th-TH')+' แถวต้นทาง · '+rows.length.toLocaleString('th-TH')+' รายการที่ไม่ซ้ำ · '+available.toLocaleString('th-TH')+' รายการมีราคาที่เสนอ · '+(rows.length-available).toLocaleString('th-TH')+' รายการสงวน';
+ const colors={resources:'#3d7a89',food:'#876232',medicine:'#397464',ammo:'#915d38',tools:'#747f8a',weapons:'#995041',attachments:'#5e7899',armor:'#6b6389',saddles:'#977349',structures:'#3e6e67',vehicles:'#476aa0',farming:'#4f854b',eggs:'#7c875f',dyes:'#875b91',recipes:'#876d48',cosmetics:'#976475',chibi:'#467e81',progression:'#625b61'};
+ // Original pictograms: simple vector silhouettes for item categories; not screenshots or game artwork.
+ const icon={
+ resources:'<path d="M17 64 31 38h38l14 26v12H17z"/><path d="M31 38 17 64h66L69 38M37 48h26M26 68h48"/>',
+ food:'<path d="M17 57h66c-2 17-12 24-33 24S19 74 17 57z"/><path d="M26 57c0-10 7-15 17-14 4-11 15-11 20-1 8-1 14 5 14 15M41 35c-6-8 4-10 0-17m19 17c-6-8 4-10 0-17"/>',
+ medicine:'<rect x="23" y="22" width="54" height="58" rx="10"/><path d="M38 22v-9h24v9m-24 24h9v-9h6v9h9v6h-9v9h-6v-9h-9z"/>',
+ ammo:'<path d="M29 25 37 14l8 11v53H29zm27 0 8-11 8 11v53H56zM29 64h16m11 0h16M29 30h16m11 0h16"/>',
+ tools:'<path d="m44 43-28 30 10 10 29-31M35 31 52 13l28 26-10 11-8-7-8 8z"/>',
+ weapons:'<path d="m73 15-8 29-26 26-9-9 26-26zM24 50l25 25m-16-8L18 82l-7-7 15-15"/>',
+ attachments:'<circle cx="50" cy="46" r="27"/><circle cx="50" cy="46" r="10"/><path d="M50 9v19m0 36v19M13 46h19m36 0h19"/>',
+ armor:'<path d="m26 23 12-5 12 7 12-7 12 5 12 20-12 9-6-7v31H32V45l-6 7-12-9zM38 18q12 22 24 0M40 45h20"/>',
+ saddles:'<path d="M16 62 22 38l16-8 10 14 18-4 12 8 6 14-14 10H26zM25 70v12h10V70m30 0v12h10V70M30 60h40"/>',
+ structures:'<path d="M12 79h76V43L50 14 12 43zM12 43h76M43 79V58h14v21M20 50h14v12H20zm46 0h14v12H66z"/>',
+ vehicles:'<path d="m13 63 14-28h46l14 28-12 13H25zM27 35l9-12h28l9 12M23 60h54"/><circle cx="32" cy="70" r="5"/><circle cx="68" cy="70" r="5"/>',
+ farming:'<path d="M51 78V35m0 18C28 53 23 35 24 23c17 1 27 13 27 30zm0-4C69 50 78 38 79 22c-21 2-28 14-28 27zM22 77h56"/>',
+ eggs:'<path d="M50 14c11 0 29 34 29 49a29 25 0 0 1-58 0c0-15 18-49 29-49zM33 63c0 10 7 17 17 17"/>',
+ dyes:'<path d="M50 12c6 12 26 29 26 46a26 26 0 0 1-52 0c0-17 20-34 26-46zM50 71a12 12 0 0 1-12-12"/>',
+ recipes:'<path d="M24 16h47v57H24c-8 0-12 5-12 9h59c8 0 14-5 14-11V28c0-8-5-12-14-12H24v57M36 34h22M36 45h22M36 56h16"/>',
+ cosmetics:'<path d="M21 31 38 23l12 8 12-8 17 8 9 20-14 9-6-7v26H32V53l-6 7-14-9z"/><path d="m44 48 6-8 6 8-6 8z"/>',
+ chibi:'<path d="M49 45c-11-18-26-12-27-2-1 7 7 16 13 18-3 9 3 20 15 20s18-11 15-20c6-2 14-11 13-18-1-10-16-16-27 2z"/><circle cx="40" cy="60" r="2"/><circle cx="60" cy="60" r="2"/><path d="M46 69q4 4 8 0"/>',
+ progression:'<path d="m50 12 18 18 20 20-20 20-18 18-18-18-20-20 20-20z"/><path d="M39 37q11-11 22 0v11H39zm-5 11h32v24H34zM50 53v10"/>'
+ };
+ function el(t,c,s){const n=document.createElement(t);if(c)n.className=c;if(s!==undefined)n.textContent=s;return n}
+ function pic(key){const div=el('div','catalog-art');div.style.setProperty('--card-accent',colors[key]||colors.progression);div.setAttribute('aria-hidden','true');const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 100 100');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','4');svg.setAttribute('stroke-linejoin','round');svg.setAttribute('stroke-linecap','round');svg.innerHTML=icon[key]||icon.progression;div.append(svg);return div}
+ let currentPage=1;
+ function quantity(){let n=Math.floor(Number(qty.value));if(!Number.isFinite(n)||n<1)return 1;return Math.min(n,9999)}
+ function command(x){let n=quantity();return '/buy '+x.a+(n===1?'':String(n))}
+ function format(n){return n.toLocaleString('th-TH')}
+ async function copy(text){
+  try{if(!navigator.clipboard||!navigator.clipboard.writeText)throw new Error();await navigator.clipboard.writeText(text)}
+  catch(e){const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}area.remove();if(!ok){copyStatus.textContent='กรุณาเลือกคำสั่งด้านบนแล้วคัดลอกด้วยตนเอง: '+text;return}}
+  copyStatus.textContent='คัดลอกคำสั่งตัวอย่างแล้ว: '+text;
+ }
+ function card(x){
+   const art=el('article','catalog-card');
+   if(x.p===null)art.setAttribute('aria-disabled','true');
+   art.append(pic(x.g),el('span','item-category',groups[x.g]),el('h3','',x.n));
+   const l=el('a','catalog-link','ภาพจริงและข้อมูล ↗');l.href=x.u;l.target='_blank';l.rel='noopener noreferrer';l.setAttribute('aria-label','ดูภาพจริงและข้อมูล '+x.n+' บน ARK Wiki');art.append(l);
+   const price=el('div','catalog-price');
+   if(x.p===null){price.append(el('strong','','รายการสงวน'),el('span','',x.r));art.append(price);return art}
+   price.append(el('strong','',format(x.p)+' Points / ชิ้น'),el('span','item-total',format(x.p*quantity())+' Points รวม '+format(quantity())+' ชิ้น'));art.append(price);
+   const actions=el('div','catalog-actions');const code=el('code','',command(x));const b=el('button','button secondary','คัดลอกคำสั่ง');b.type='button';b.addEventListener('click',()=>copy(command(x)));b.setAttribute('aria-label','คัดลอกคำสั่งตัวอย่าง '+x.n);actions.append(code,b);art.append(actions);art.dataset.unit=String(x.p);art.dataset.alias=x.a;return art
+ }
+ function normalized(v){return v.toLowerCase().replace(/[^a-z0-9ก-๙]+/g,'')}
+ function selected(){
+   const q=normalized(search.value.trim());const gs=group.value,ss=status.value;
+   const out=rows.filter(x=>(gs==='all'||x.g===gs)&&(ss==='all'||(ss==='available'&&x.p!==null)||(ss==='reserved'&&x.p===null))&&(!q||normalized(x.n+' '+x.a+' '+groups[x.g]+' '+x.c+' '+(x.r||'')).includes(q)));
+   const mode=sort.value;
+   return out.sort((a,b)=>mode==='name'?a.n.localeCompare(b.n,'en'):mode==='name-desc'?b.n.localeCompare(a.n,'en'):(a.p===null||b.p===null)?(a.p===null?1:0)-(b.p===null?1:0)||a.n.localeCompare(b.n,'en'):mode==='price'?a.p-b.p||a.n.localeCompare(b.n,'en'):b.p-a.p||a.n.localeCompare(b.n,'en'));
+ }
+ function render(){
+   const out=selected();const pageCount=Math.max(1,Math.ceil(out.length/perPage));currentPage=Math.max(1,Math.min(currentPage,pageCount));
+   list.replaceChildren();const frag=document.createDocumentFragment();for(const x of out.slice((currentPage-1)*perPage,currentPage*perPage))frag.append(card(x));list.append(frag);
+   if(!out.length)list.append(el('p','empty-state','ไม่มีรายการที่ตรงกับคำค้น ลองเปลี่ยนหมวดหรือเลือก “ทั้งหมด + รายการสงวน”'));
+   summary.textContent='พบ '+format(out.length)+' รายการ · '+format(available)+' มีราคาที่เสนอ / '+format(rows.length)+' รายการทั้งหมด';
+   pageLabel.textContent=String(currentPage)+' / '+String(pageCount);prev.disabled=currentPage<=1;next.disabled=currentPage>=pageCount;
+ }
+ function reset(){currentPage=1;render()}
+ for(const n of [search,group,status,sort])n.addEventListener(n===search?'input':'change',reset);
+ qty.addEventListener('input',()=>{
+   for(const c of list.querySelectorAll('[data-unit]')){
+    c.querySelector('.item-total').textContent=format(Number(c.dataset.unit)*quantity())+' Points รวม '+format(quantity())+' ชิ้น';
+    c.querySelector('code').textContent='/buy '+c.dataset.alias+(quantity()===1?'':String(quantity()));
+   }
+ });
+ qty.addEventListener('change',()=>{qty.value=quantity()});
+ prev.addEventListener('click',()=>{currentPage--;render();summary.scrollIntoView({block:'center',behavior:'smooth'})});
+ next.addEventListener('click',()=>{currentPage++;render();summary.scrollIntoView({block:'center',behavior:'smooth'})});
+ render()
+});
+</script>
+</body>
+</html>
