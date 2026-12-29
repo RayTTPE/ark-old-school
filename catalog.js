@@ -12,13 +12,11 @@
   groups.forEach(g=>{const opt=document.createElement('option');opt.value=g;opt.textContent=title(g);filter.append(opt);});
   let page=1;
   const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
-  const icon={RESOURCES:'◆',FOOD:'❖',MEDICINE:'✚',AMMO:'▰',FIREARMS:'✦',BOSS:'♜'};
   function card(row){
     const article=el('article',undefined,'catalog-entry');
     const top=el('div',undefined,'catalog-entry-top');
-    const symbol=el('span',isDino?'◇':(icon[row.category]||'◆'),'catalog-symbol');symbol.setAttribute('aria-hidden','true');
     const body=el('div',undefined,'catalog-entry-body');body.append(el('span',title(group(row)),'overline'),el('h3',row.name));
-    top.append(symbol,body);article.append(top);
+    top.append(body);article.append(top);
     const price=el('div',fmt.format(row.price)+' แต้ม','catalog-price-value');article.append(price);
     if(row.quantity!==undefined)article.append(el('p',fmt.format(row.quantity)+' ชิ้น / ชุด','catalog-qty'));
     if(Array.isArray(row.parts)){
