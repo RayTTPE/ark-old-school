@@ -12,8 +12,8 @@ document.querySelectorAll('.copy').forEach(btn=>btn.addEventListener('click',asy
 }));
 const tabs=Array.from(document.querySelectorAll('[data-zone]'));const safePanel=document.querySelector('#safe-desc');
 const zoneCopy={
- inside:{state:'อยู่ในเขตป้องกัน',title:'ใช้พื้นที่ร่วมกันได้',body:'ระบบตั้งใจป้องกันการโจมตีระหว่างผู้เล่นและการโจมตีผ่านขอบเขตจากทั้งสองด้าน รวมถึง Royal structures ที่ลงทะเบียนแล้ว กรุณาเคารพพื้นที่ ไม่หลบเข้ามาหลัง raid หรือใช้เป็นฐานซุ่มโจมตี'},
- outside:{state:'ช่วงคุ้มครองเมื่อออกจากเขต',title:'ออกจากเมืองแล้ว มีเวลาตั้งตัว',body:'ระบบตั้งใจคุ้มครองการโจมตี 300 วินาที (5 นาที) เมื่อออกจาก Safe Zone เพื่อให้เดินทางออกได้โดยไม่ถูกดักปล้น เมื่อหมดเวลา ถ้าไม่มีสิทธิ์ PvE อื่นก็กลับสู่ PvP ปกติ'}
+ inside:{state:'อยู่ในเขตป้องกัน',title:'ใช้พื้นที่ร่วมกันได้',body:'ระบบป้องกันการโจมตีระหว่างผู้เล่นและการโจมตีผ่านขอบเขตจากทั้งสองด้าน รวมถึงสิ่งปลูกสร้างของเมืองที่อยู่ในระบบป้องกัน กรุณาเคารพพื้นที่ ไม่หลบเข้ามาหลัง raid หรือใช้เป็นฐานซุ่มโจมตี'},
+ outside:{state:'ช่วงคุ้มครองเมื่อออกจากเขต',title:'ออกจากเมืองแล้ว มีเวลาตั้งตัว',body:'ระบบคุ้มครองการโจมตี 300 วินาที (5 นาที) เมื่อออกจาก Safe Zone เพื่อให้เดินทางออกได้โดยไม่ถูกดักปล้น เมื่อหมดเวลา ถ้าไม่มีสิทธิ์ PvE อื่นก็กลับสู่ PvP ปกติ'}
 };
 function pickTab(tab){tabs.forEach(t=>{t.setAttribute('aria-selected',String(t===tab));t.tabIndex=t===tab?0:-1;});const item=zoneCopy[tab.dataset.zone];safePanel.setAttribute('aria-labelledby',tab.id);safePanel.querySelector('.status-label').textContent=item.state;safePanel.querySelector('h3').textContent=item.title;safePanel.querySelector('p').textContent=item.body;}
 tabs.forEach((t,i)=>{t.addEventListener('click',()=>pickTab(t));t.addEventListener('keydown',e=>{let next;if(e.key==='ArrowRight'||e.key==='ArrowLeft')next=tabs[1-i];else if(e.key==='Home')next=tabs[0];else if(e.key==='End')next=tabs[tabs.length-1];if(next){e.preventDefault();pickTab(next);next.focus();}});});pickTab(tabs[0]);

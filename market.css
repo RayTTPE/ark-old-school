@@ -85,3 +85,23 @@
   .market-command{display:grid;grid-template-columns:1fr auto;gap:8px;margin:14px 0}
   .market-command code{font-size:.83rem}.market-command span{font-size:.85rem;padding:0}
 }
+
+/* Production catalog: same capital palette, compact and touch friendly. */
+.catalog-section{margin-top:34px;scroll-margin-top:90px}
+.catalog-toolbar{display:grid;grid-template-columns:2fr 1fr;gap:14px;margin:18px 0;align-items:end}
+.catalog-toolbar label{display:flex;flex-direction:column;gap:7px;color:#dbe8e5;font-weight:650;min-width:0}
+.catalog-toolbar input,.catalog-toolbar select{width:100%;box-sizing:border-box;min-height:44px;padding:10px 13px;min-width:0;border-radius:8px;border:1px solid #66898c;background:#152d35;color:#f5f1e5;font:inherit}
+.catalog-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px;align-items:start}
+.catalog-entry{min-width:0;padding:17px;background:var(--grain),linear-gradient(135deg,#203a41,#23303b);border:1px solid #66898c;border-radius:10px}
+.catalog-entry-top{display:flex;gap:10px;align-items:flex-start}
+.catalog-symbol{display:grid;place-items:center;color:#ffd18a;background:#14303b;border:1px solid #779c97;border-radius:8px;width:40px;height:40px;flex:0 0 40px;font-size:1.35rem}
+.catalog-entry-body{min-width:0;overflow-wrap:anywhere}.catalog-entry h3{font-size:1.03rem;line-height:1.4;margin:5px 0}
+.catalog-price-value{font-size:1.25rem;font-weight:850;color:#ffd18a;margin:9px 0 3px}
+.catalog-qty{color:#e1eae7;font-size:.94rem}.catalog-detail summary{cursor:pointer;color:#c8e5e2;margin-top:8px;min-height:30px}
+.catalog-detail ul{margin:7px 0 0;padding-left:20px;font-size:.88rem;color:#d5e4e1;overflow-wrap:anywhere}
+.catalog-pages{display:flex;align-items:center;justify-content:center;gap:12px;margin:19px 0 30px}
+.catalog-pages button{font:inherit;padding:9px 12px;min-height:44px;border-radius:8px;border:1px solid #6d9696;color:#ffce8c;background:#10202b;cursor:pointer}
+.catalog-pages button:disabled{opacity:.42;cursor:not-allowed}.catalog-empty{grid-column:1/-1;padding:20px}
+.server-name strong{overflow-wrap:anywhere;word-break:break-word}
+@media(max-width:800px){.catalog-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.catalog-toolbar,.catalog-list{grid-template-columns:1fr}.catalog-entry{padding:15px}.catalog-entry h3{font-size:1.1rem}}
